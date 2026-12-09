@@ -559,14 +559,58 @@
     }
     .btn-neon:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(0, 230, 118, 0.45); }
 
-    /* BRIGHT FAQ SECTION */
-    .faq-sec { background: #ffffff; }
-    .faq-list { display: grid; gap: 14px; max-width: 920px; }
+    .showcase { background: #eaf0f7; }
+    .showcase .sec-head { margin-bottom: 22px; }
+    .showcase-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .showcase-controls[hidden] { display: none; }
+    .showcase-controls button {
+      min-width: 44px;
+      border: 1px solid #bac8da;
+      background: #fff;
+      color: var(--text-dark);
+      padding: 9px 12px;
+    }
+    .showcase-controls button:hover { border-color: #617187; background: #f4f7fc; }
+    .showcase-track {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      overscroll-behavior-inline: contain;
+      scrollbar-width: none;
+      border: 1px solid #bac8da;
+      border-radius: 16px;
+      background: #fff;
+    }
+    .showcase-track::-webkit-scrollbar { display: none; }
+    .showcase-track figure { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; }
+    .showcase-track img {
+      display: block;
+      width: 100%;
+      height: clamp(250px, 52vw, 640px);
+      padding: clamp(12px, 2vw, 28px);
+      object-fit: contain;
+    }
+    .showcase-track figcaption {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 12px;
+      padding: 16px clamp(14px, 3vw, 32px);
+      border-top: 1px solid var(--border-light);
+      color: var(--text-dark);
+      font-size: clamp(14px, 2vw, 19px);
+      font-weight: 700;
+      background: #f7f9fc;
+    }
+    .showcase-track figcaption span { color: #51647f; font-variant-numeric: tabular-nums; }
+
+    .faq-sec { background: #ffffff; padding: clamp(44px, 6vw, 74px) 0; }
+    .faq-sec .sec-head { margin-bottom: 22px; }
+    .faq-list { display: grid; gap: 8px; max-width: 920px; }
     details.faq-item {
       background: #f8fafc;
       border: 1px solid var(--border-light);
       border-radius: 12px;
-      padding: 18px 22px;
+      padding: 13px 17px;
     }
     details.faq-item summary {
       font-weight: 800;
@@ -575,6 +619,59 @@
       cursor: pointer;
     }
     details.faq-item p { margin-top: 10px; font-size: 14.5px; color: var(--text-muted); }
+
+    .reviews-sec { background: #f4f7fc; }
+    .reviews-sec .sec-head { margin-bottom: 22px; }
+    .reviews-window { overflow: hidden; margin-bottom: 24px; }
+    .reviews-belt { display: flex; width: max-content; }
+    .reviews-belt.is-running { animation: reviews-left 68s linear infinite; }
+    .reviews-belt.is-paused { animation-play-state: paused; }
+    @keyframes reviews-left { to { transform: translateX(-50%); } }
+    .reviews-group { display: flex; flex: none; gap: 14px; padding-right: 14px; }
+    .review-card {
+      width: clamp(248px, 68vw, 340px);
+      min-height: 174px;
+      padding: 18px;
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      background: #fff;
+    }
+    .review-card p { margin: 7px 0 10px; }
+    .review-card small { color: var(--text-muted); }
+    .review-stars { color: #a3480f; letter-spacing: .12em; }
+    @media (prefers-reduced-motion: reduce) {
+      .reviews-belt.is-running { animation: none; }
+      .reviews-window { overflow-x: auto; }
+      .reviews-group[aria-hidden], #reviewsPlayback { display: none; }
+    }
+    .reviews-panel {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px 32px;
+      border: 1px solid var(--border-light);
+      border-left: 4px solid var(--accent);
+      border-radius: 14px;
+      background: #fff;
+      padding: clamp(20px, 4vw, 46px);
+    }
+    .reviews-panel div { flex: 1 1 300px; }
+    .reviews-panel h3 { margin-bottom: 6px; }
+    .reviews-panel p { max-width: 650px; color: var(--text-muted); }
+    .review-dialog {
+      position: fixed;
+      inset: 0;
+      margin: auto;
+      width: min(460px, calc(100% - 32px));
+      max-height: calc(100% - 32px);
+      overflow: auto;
+      color: var(--text-dark);
+    }
+    .review-dialog::backdrop { background: rgba(11, 15, 23, 0.72); }
+    .review-dialog h2 { font-size: 22px; padding-right: 24px; }
+    .review-dialog p { color: var(--text-muted); margin: 6px 0 14px; }
+    .review-dialog textarea { resize: vertical; }
 
     /* DARK FOOTER */
     footer {
@@ -655,9 +752,6 @@
       .neon-epiphany-zone { padding: clamp(44px, 8vh, 90px) 44px; }
       .neon-step-card { padding: clamp(28px, 4vw, 54px); min-height: clamp(235px, 34vh, 355px); }
       .neon-cta-bar { padding: 40px 28px; }
-      .faq-sec { padding: clamp(130px, 23vh, 245px) 0; }
-      .faq-list { gap: 20px; }
-      details.faq-item { padding: clamp(65px, 11vh, 115px) 32px; }
     }
     @media (max-width: 1120px) {
       .header-phone { display: none; }
@@ -972,7 +1066,24 @@
     </div>
   </section>
 
-  <!-- BRIGHT FAQ SECTION -->
+  <section id="gallery" class="showcase" aria-labelledby="galleryTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <h2 id="galleryTitle">Трикотаж в деталях</h2>
+          <p>Фотогалерея продукции: манжеты, подвязы, рукава, полотно и комплекты.</p>
+        </div>
+        <div class="showcase-controls" id="galleryControls" hidden>
+          <button type="button" class="btn btn-sm" data-gallery-step="-1" aria-label="Предыдущая фотография">‹</button>
+          <button type="button" class="btn btn-sm" id="galleryPlayback">Пауза</button>
+          <button type="button" class="btn btn-sm" data-gallery-step="1" aria-label="Следующая фотография">›</button>
+        </div>
+      </div>
+      <div class="showcase-track" id="galleryTrack" tabindex="0" role="group" aria-label="Фотографии продукции"></div>
+      <noscript><p>Для просмотра фотогалереи включите JavaScript.</p></noscript>
+    </div>
+  </section>
+
   <section id="faq" class="faq-sec">
     <div class="container">
       <div class="sec-head">
@@ -983,7 +1094,7 @@
       </div>
 
       <div class="faq-list">
-        <details class="faq-item" open>
+        <details class="faq-item">
           <summary>Какая минимальная сумма или объём оптового заказа?</summary>
           <p>Минимальная партия зависит от категории со склада: для манжет и подвязов — от 1 упаковки (50 пар / 50 шт.), для комплектов — от 30 комплектов, для трикотажной «трубы» — от 1 бобины (5 кг), для полотна — от 1 рулона (~20 кг). При индивидуальной вязке под заказ минимальный тираж рассчитывается от 100–300 единиц.</p>
         </details>
@@ -1002,6 +1113,56 @@
           <summary>Как осуществляется доставка и какие документы предоставляете?</summary>
           <p>Отправляем заказы транспортными компаниями (СДЭК, Деловые Линии, ПЭК и др.) по всей России и СНГ, также доступен самовывоз со склада в Санкт-Петербурге. Работаем по безналичному расчёту с предоставлением УПД / накладной.</p>
         </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="reviews-sec">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <h2>Отзывы клиентов</h2>
+          <p>Демонстрационные примеры для макета. Это не отзывы реальных клиентов.</p>
+        </div>
+        <button type="button" class="btn btn-outline-dark btn-sm" id="reviewsPlayback" hidden>Пауза отзывов</button>
+      </div>
+      <div class="reviews-window">
+        <div class="reviews-belt" id="reviewsBelt">
+          <div class="reviews-group">
+            <article class="review-card">
+              <div class="review-stars" role="img" aria-label="5 из 5">★★★★★</div>
+              <p>«Подбирали манжеты к партии курток. Прислали варианты оттенков, и мы быстро выбрали подходящий.»</p>
+              <small>Пример · Швейный цех</small>
+            </article>
+            <article class="review-card">
+              <div class="review-stars" role="img" aria-label="5 из 5">★★★★★</div>
+              <p>«Манжеты и подвязы взяли комплектом. Цвет совпал, на готовом изделии всё выглядит аккуратно.»</p>
+              <small>Пример · Бренд одежды</small>
+            </article>
+            <article class="review-card">
+              <div class="review-stars" role="img" aria-label="4 из 5">★★★★☆</div>
+              <p>«Для первой партии взяли небольшой объём. Хотелось бы больше готовых оттенков, но из наличия нашли подходящий.»</p>
+              <small>Пример · Ателье</small>
+            </article>
+            <article class="review-card">
+              <div class="review-stars" role="img" aria-label="5 из 5">★★★★★</div>
+              <p>«Заказывали трикотажную трубу под нарезку. Удобно, что ширину согласовали до выставления счёта.»</p>
+              <small>Пример · Производство спецодежды</small>
+            </article>
+            <article class="review-card">
+              <div class="review-stars" role="img" aria-label="5 из 5">★★★★★</div>
+              <p>«Уточнили сроки до заказа, а после отгрузки прислали трек. Это помогло запланировать пошив.»</p>
+              <small>Пример · Оптовый покупатель</small>
+            </article>
+          </div>
+        </div>
+      </div>
+      <div class="reviews-panel">
+        <div>
+          <h3>Уже заказывали у нас?</h3>
+          <p>Расскажите, что заказывали, как изделия показали себя в работе и что мы можем улучшить.</p>
+        </div>
+        <button type="button" class="btn btn-outline-dark" id="openReview" aria-haspopup="dialog">Написать отзыв</button>
       </div>
     </div>
   </section>
@@ -1026,7 +1187,9 @@
             <li><a href="#catalog">Каталог манжет и цены</a></li>
             <li><a href="#production">О производстве</a></li>
             <li><a href="#steps">Этапы заказа</a></li>
+            <li><a href="#gallery">Фотогалерея</a></li>
             <li><a href="#faq">Частые вопросы</a></li>
+            <li><a href="#reviews">Отзывы клиентов</a></li>
             <li><a href="https://xn----7sbabmflh2bpmg4d4g.xn--p1ai/privacy" target="_blank" rel="noopener">Политика конфиденциальности</a></li>
           </ul>
         </div>
@@ -1083,6 +1246,31 @@
       </form>
     </div>
   </div>
+
+  <dialog class="modal-box review-dialog" id="reviewDialog" aria-labelledby="reviewTitle" aria-describedby="reviewNotice">
+    <button type="button" class="modal-close" id="closeReview" aria-label="Закрыть">×</button>
+    <h2 id="reviewTitle">Написать отзыв</h2>
+    <p id="reviewNotice">Демонстрационная форма. Отзыв не сохраняется и не отправляется.</p>
+    <form method="dialog" id="reviewForm">
+      <div class="form-group">
+        <label for="reviewRating">Оценка</label>
+        <select class="form-control" id="reviewRating" required autofocus>
+          <option value="">Выберите оценку</option>
+          <option value="5">★★★★★ — 5 из 5</option>
+          <option value="4">★★★★☆ — 4 из 5</option>
+          <option value="3">★★★☆☆ — 3 из 5</option>
+          <option value="2">★★☆☆☆ — 2 из 5</option>
+          <option value="1">★☆☆☆☆ — 1 из 5</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="reviewText">Текст отзыва</label>
+        <textarea class="form-control" id="reviewText" rows="4" maxlength="1000" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Готово</button>
+    </form>
+    <p id="reviewFeedback" role="status"></p>
+  </dialog>
 
   <script>
     function openOrderModal(productName) {
@@ -1213,6 +1401,96 @@
       });
     }
     catalogTabs.forEach(tab => tab.addEventListener('click', () => filterCatalog(tab.dataset.filter)));
+
+    const galleryTrack = document.getElementById('galleryTrack');
+    const galleryControls = document.getElementById('galleryControls');
+    const galleryPlayback = document.getElementById('galleryPlayback');
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    const galleryProducts = catalogGroups.map(group => group[3][0]);
+    galleryProducts.forEach(([id, title], index) => {
+      const slide = document.createElement('figure');
+      const image = document.createElement('img');
+      image.alt = title;
+      image.loading = 'lazy';
+      image.src = `./${id}-1.jpg`;
+      const caption = document.createElement('figcaption');
+      const number = document.createElement('span');
+      number.textContent = `${String(index + 1).padStart(2, '0')} / ${String(galleryProducts.length).padStart(2, '0')}`;
+      caption.append(number, title);
+      slide.append(image, caption);
+      galleryTrack.append(slide);
+    });
+
+    let paused = motion.matches;
+    let galleryTimer;
+    let galleryVisible = false;
+    const moveGallery = step => {
+      const width = galleryTrack.clientWidth;
+      const current = Math.round(galleryTrack.scrollLeft / width);
+      const next = (current + step + galleryProducts.length) % galleryProducts.length;
+      const wrap = Math.abs(next - current) > 1;
+      galleryTrack.scrollTo({ left: next * width, behavior: motion.matches || wrap ? 'instant' : 'smooth' });
+    };
+    const updatePlayback = () => {
+      galleryPlayback.textContent = paused ? 'Автопоказ' : 'Пауза';
+      clearInterval(galleryTimer);
+      if (!paused && galleryVisible && !document.hidden) {
+        galleryTimer = setInterval(() => moveGallery(1), 3000);
+      }
+    };
+    galleryPlayback.addEventListener('click', () => {
+      paused = !paused;
+      updatePlayback();
+    });
+    galleryControls.querySelectorAll('[data-gallery-step]').forEach(button => {
+      button.addEventListener('click', () => {
+        moveGallery(Number(button.dataset.galleryStep));
+        updatePlayback();
+      });
+    });
+    galleryTrack.addEventListener('keydown', event => {
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+      event.preventDefault();
+      moveGallery(event.key === 'ArrowLeft' ? -1 : 1);
+    });
+    motion.addEventListener('change', event => {
+      if (event.matches) paused = true;
+      updatePlayback();
+    });
+    document.addEventListener('visibilitychange', updatePlayback);
+    new IntersectionObserver(([entry]) => {
+      galleryVisible = entry.isIntersecting;
+      updatePlayback();
+    }).observe(galleryTrack);
+    galleryControls.hidden = false;
+    updatePlayback();
+
+    const reviewsBelt = document.getElementById('reviewsBelt');
+    const reviewsCopy = reviewsBelt.firstElementChild.cloneNode(true);
+    reviewsCopy.setAttribute('aria-hidden', 'true');
+    reviewsBelt.append(reviewsCopy);
+    reviewsBelt.classList.add('is-running');
+    const reviewsPlayback = document.getElementById('reviewsPlayback');
+    reviewsPlayback.hidden = false;
+    reviewsPlayback.addEventListener('click', () => {
+      const stopped = reviewsBelt.classList.toggle('is-paused');
+      reviewsPlayback.textContent = stopped ? 'Движение отзывов' : 'Пауза отзывов';
+    });
+
+    const reviewDialog = document.getElementById('reviewDialog');
+    const reviewForm = document.getElementById('reviewForm');
+    const reviewFeedback = document.getElementById('reviewFeedback');
+    document.getElementById('openReview').addEventListener('click', () => reviewDialog.showModal());
+    document.getElementById('closeReview').addEventListener('click', () => reviewDialog.close());
+    reviewDialog.addEventListener('close', () => {
+      reviewForm.reset();
+      reviewFeedback.textContent = '';
+    });
+    reviewForm.addEventListener('submit', event => {
+      event.preventDefault();
+      reviewForm.reset();
+      reviewFeedback.textContent = 'Демо завершено. Отзыв не отправлен.';
+    });
 
     function submitForm(e, context) {
       e.preventDefault();
