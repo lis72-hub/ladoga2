@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Трикотажные манжеты и подвязы оптом от производителя | ЛадогА</title>
+  <meta name="description" content="Оптовое производство трикотажных манжет, подвязов, воротников, рукавов-труб и полотна в Санкт-Петербурге. Крупный и мелкий опт со склада и под заказ по всей России." />
+  <style>
+    :root {
+      --dark-bg: #111622;
+      --dark-surface: #182032;
+      --light-bg: #ffffff;
+      --soft-bg: #f4f7fb;
+      --accent: #ff5500;
+      --accent-hover: #e04800;
+      --neon-cyan: #00e5ff;
+      --neon-lime: #00e676;
+      --neon-violet: #651fff;
+      --text-dark: #121723;
+      --text-muted: #5a657d;
+      --border-light: #e2e8f0;
+      --radius: 14px;
+      --catalog-bg: #27364c;
+      --catalog-panel: #31435b;
+      --catalog-line: #516680;
+      --catalog-ink: #f4f7fc;
+      --catalog-muted: #cfdae9;
+      --catalog-accent: #ffb18a;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif;
+      background: var(--light-bg);
+      color: var(--text-dark);
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    .nowrap { white-space: nowrap; }
+
+    .topbar {
+      background: #e7edf5;
+      color: #3b4b63;
+      font-size: 13px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .topbar a { color: var(--text-dark); white-space: nowrap; }
+    .topbar a:hover { color: #a23808; }
+
+    header {
+      background: #f7f9fc;
+      color: var(--text-dark);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .nav-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 76px;
+      gap: 20px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 22px;
+      color: var(--text-dark);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .logo-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent) 0%, #ff8800 100%);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 19px;
+      font-weight: 900;
+    }
+    .logo span small {
+      display: block;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    nav.main-nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 14.5px;
+      font-weight: 500;
+    }
+    nav.main-nav a {
+      white-space: nowrap;
+      color: #34435a;
+      transition: color 0.2s;
+    }
+    nav.main-nav a:hover { color: #a23808; }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-shrink: 0;
+    }
+    .header-phone {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--text-dark);
+      white-space: nowrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14.5px;
+      cursor: pointer;
+      border: none;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 6px 20px rgba(255, 85, 0, 0.28);
+    }
+    .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
+    .btn-outline-dark {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      color: var(--text-dark);
+    }
+    .btn-outline-dark:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-sm { padding: 10px 16px; font-size: 13.5px; }
+
+    #categories, #catalog { background: var(--catalog-bg); }
+    .hero {
+      background: radial-gradient(ellipse at 80% 0%, #405873, var(--catalog-bg) 75%);
+      padding: 60px 0 68px;
+      border-bottom: 1px solid var(--catalog-line);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.22fr 0.78fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: #fff0e6;
+      border: 1px solid #ffd4bc;
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 99px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-size: 40px;
+      line-height: 1.15;
+      margin-bottom: 18px;
+      font-weight: 850;
+      color: var(--catalog-ink);
+    }
+    .hero p.lead {
+      font-size: 17px;
+      color: var(--catalog-muted);
+      margin-bottom: 28px;
+      max-width: 610px;
+    }
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      border-top: 1px solid var(--catalog-line);
+      padding-top: 22px;
+    }
+    .stat-item strong {
+      display: block;
+      font-size: 22px;
+      color: var(--catalog-accent);
+      white-space: nowrap;
+    }
+    .stat-item span { font-size: 13.5px; color: var(--catalog-muted); }
+
+    .hero-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      padding: 28px;
+      border-radius: 16px;
+      box-shadow: 0 20px 45px rgba(17, 22, 34, 0.08);
+    }
+    .hero-card h3 { font-size: 20px; margin-bottom: 6px; color: var(--text-dark); }
+    .hero-card p { font-size: 13.5px; color: var(--text-muted); margin-bottom: 18px; }
+
+    .form-group { margin-bottom: 13px; }
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+    .form-control {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      font-size: 14.5px;
+      font-family: inherit;
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(255, 85, 0, 0.12);
+    }
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin: 12px 0 16px;
+    }
+    .checkbox-row input { margin-top: 3px; accent-color: var(--accent); }
+    .checkbox-row a { color: var(--accent); text-decoration: underline; }
+
+    /* GENERIC BRIGHT SECTIONS */
+    section { padding: 68px 0; }
+    section[id], #steps, #contacts { scroll-margin-top: 76px; }
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 34px;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .sec-head h2 {
+      font-size: 32px;
+      font-weight: 850;
+      color: var(--text-dark);
+    }
+    .sec-head p { color: var(--text-muted); max-width: 650px; font-size: 15.5px; }
+
+    /* CATEGORIES */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .cat-card {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 24px;
+      transition: all 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+    }
+    .cat-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-3px);
+      box-shadow: 0 14px 30px rgba(255, 85, 0, 0.1);
+    }
+    .cat-card h3 { font-size: 19px; margin-bottom: 8px; color: var(--text-dark); }
+    .cat-card p { font-size: 14px; color: var(--text-muted); margin-bottom: 16px; }
+    .cat-meta { font-size: 13.5px; font-weight: 700; color: var(--accent); white-space: nowrap; }
+
+    #categories .sec-head h2, #catalog .sec-head h2, .cat-card h3 { color: var(--catalog-ink); }
+    #categories .sec-head p, #catalog .sec-head p, .cat-card p { color: var(--catalog-muted); }
+    .cat-card { background: var(--catalog-panel); border-color: var(--catalog-line); }
+    .cat-meta { color: var(--catalog-accent); white-space: normal; }
+
+    .catalog-sec {
+      color: var(--catalog-ink);
+      border-top: 1px solid var(--catalog-line);
+      padding-bottom: 88px;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .tab-btn {
+      padding: 10px 20px;
+      border-radius: 99px;
+      border: 1px solid var(--catalog-line);
+      background: var(--catalog-panel);
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      color: var(--catalog-ink);
+      white-space: nowrap;
+      transition: all 0.2s;
+    }
+    .tab-btn.active, .tab-btn:hover {
+      background: var(--catalog-accent);
+      color: #202f43;
+      border-color: var(--catalog-accent);
+    }
+
+    .catalog-row { margin-top: 36px; }
+    .catalog-row h3 {
+      border-top: 1px solid var(--catalog-line);
+      padding: 13px 0 16px;
+      font-size: clamp(18px, 2vw, 24px);
+    }
+    .catalog-row h3 span { color: var(--catalog-accent); margin-right: 12px; font-size: .6em; letter-spacing: .12em; }
+    .prod-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .prod-grid.wide { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+    .prod-grid.reverse { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+    .prod-grid.feature { grid-template-columns: minmax(0, 1fr); }
+    .catalog-sec [hidden] { display: none; }
+    .prod-card {
+      min-width: 0;
+      display: grid;
+      grid-template-rows: auto 1fr;
+      background: var(--catalog-panel);
+      border: 1px solid var(--catalog-line);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .feature .prod-card { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); grid-template-rows: auto; }
+    .prod-visual { min-width: 0; position: relative; background: #e9edf2; }
+    .photo-track {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      overscroll-behavior-inline: contain;
+    }
+    .photo-track::-webkit-scrollbar { display: none; }
+    .photo-track img {
+      flex: 0 0 100%;
+      min-width: 0;
+      width: 100%;
+      height: clamp(210px, 26vh, 300px);
+      padding: 12px 0;
+      object-fit: contain;
+      scroll-snap-align: start;
+    }
+    .wide img, .reverse img { height: clamp(240px, 31vh, 345px); }
+    .feature img { height: clamp(270px, 35vh, 370px); }
+    .photo-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid #70829a;
+      background: #27364c;
+      color: white;
+      font-size: 22px;
+      cursor: pointer;
+    }
+    .photo-arrow:hover, .photo-arrow:focus-visible { background: #465b77; }
+    .photo-prev { left: 10px; }
+    .photo-next { right: 10px; }
+    .photo-count {
+      position: absolute;
+      right: 12px;
+      bottom: 10px;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: #27364c;
+      color: white;
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+      pointer-events: none;
+    }
+    .prod-body { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 16px 18px; }
+    .prod-body h4 { font-size: 19px; line-height: 1.25; }
+    .prod-category { color: var(--catalog-accent); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; }
+    .prod-body .btn { margin-top: auto; }
+    .feature .prod-body { justify-content: center; padding: clamp(18px, 4vw, 50px); }
+    .feature .prod-body h4 { font-size: clamp(23px, 3vw, 36px); }
+    .feature .prod-body .btn { margin-top: 12px; }
+    .catalog-sec noscript a { text-decoration: underline; }
+    /* Full-width hard break from the dark catalog into the light section. */
+    .dimension-tunnel {
+      background: #f4f7fc;
+      padding: clamp(80px, 14vh, 156px) 0;
+      position: relative;
+      color: var(--text-dark);
+    }
+    .tunnel-intro {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 44px;
+    }
+    .tunnel-intro span {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #486282;
+      margin-bottom: 10px;
+    }
+    .tunnel-intro h2 {
+      font-size: 32px;
+      font-weight: 850;
+      color: var(--text-dark);
+      margin-bottom: 12px;
+    }
+    .tunnel-intro p { font-size: 16px; color: var(--text-muted); }
+
+    .dim-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-bottom: clamp(88px, 15vh, 166px);
+    }
+    .dim-card {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: clamp(26px, 5vw, 66px);
+    }
+    .dim-card h3 { font-size: 22px; color: var(--text-dark); margin-bottom: 8px; }
+    .dim-card p { font-size: 16px; color: var(--text-muted); }
+
+    /* DAZZLING WHITE & NEON DIMENSION CORE */
+    .neon-epiphany-zone {
+      background: #ffffff;
+      color: var(--text-dark);
+      border-radius: 24px;
+      padding: 48px 44px;
+      position: relative;
+      box-shadow:
+        0 0 0 2px #ffffff,
+        0 0 40px rgba(0, 190, 225, 0.15),
+        0 12px 60px rgba(39, 54, 76, 0.10);
+      border: 2px solid var(--neon-cyan);
+    }
+    .neon-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #0f172a;
+      color: var(--neon-cyan);
+      padding: 6px 14px;
+      border-radius: 99px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      box-shadow: 0 0 18px rgba(0, 229, 255, 0.35);
+    }
+    .neon-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 2px solid #f1f5f9;
+    }
+    .neon-header h2 {
+      font-size: 32px;
+      font-weight: 900;
+      color: #0b0f17;
+      line-height: 1.2;
+    }
+    .neon-header p {
+      max-width: 600px;
+      font-size: 15.5px;
+      color: #475569;
+    }
+
+    /* Same structured 4-step grid as upper sections, lit with neon accents */
+    .neon-steps-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+    .neon-step-card {
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 22px;
+      position: relative;
+      transition: all 0.2s;
+    }
+    .neon-step-card:hover {
+      border-color: var(--neon-violet);
+      box-shadow: 0 10px 28px rgba(101, 31, 255, 0.14);
+    }
+    .neon-step-num {
+      display: inline-block;
+      background: linear-gradient(90deg, var(--neon-cyan) 0%, var(--neon-lime) 100%);
+      color: #0b0f17;
+      font-weight: 900;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+      white-space: nowrap;
+    }
+    .neon-step-card h4 { font-size: 16.5px; font-weight: 800; color: #0b0f17; margin-bottom: 8px; }
+    .neon-step-card p { font-size: 13.5px; color: #475569; }
+
+    .neon-cta-bar {
+      background: linear-gradient(90deg, #f8fafc 0%, #eff6ff 100%);
+      border: 1.5px solid #bae6fd;
+      border-radius: 16px;
+      padding: 24px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .neon-cta-bar h3 { font-size: 20px; font-weight: 850; color: #0b0f17; margin-bottom: 4px; }
+    .neon-cta-bar p { font-size: 14px; color: #475569; }
+    .btn-neon {
+      background: linear-gradient(90deg, #00d2ff 0%, #00e676 100%);
+      color: #0b0f17;
+      font-weight: 900;
+      box-shadow: 0 8px 25px rgba(0, 210, 255, 0.35);
+    }
+    .btn-neon:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(0, 230, 118, 0.45); }
+
+    /* BRIGHT FAQ SECTION */
+    .faq-sec { background: #ffffff; }
+    .faq-list { display: grid; gap: 14px; max-width: 920px; }
+    details.faq-item {
+      background: #f8fafc;
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 18px 22px;
+    }
+    details.faq-item summary {
+      font-weight: 800;
+      font-size: 16px;
+      color: var(--text-dark);
+      cursor: pointer;
+    }
+    details.faq-item p { margin-top: 10px; font-size: 14.5px; color: var(--text-muted); }
+
+    /* DARK FOOTER */
+    footer {
+      background: var(--dark-bg);
+      color: #94a3b8;
+      padding: 56px 0 30px;
+      font-size: 14px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.9fr 1fr;
+      gap: 36px;
+      margin-bottom: 36px;
+    }
+    footer h4 { color: #ffffff; font-size: 16px; margin-bottom: 14px; }
+    footer ul { list-style: none; display: grid; gap: 9px; }
+    footer a { white-space: nowrap; }
+    footer a:hover { color: var(--neon-cyan); }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    /* MODAL */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(11, 15, 23, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 999;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: #ffffff;
+      border-radius: 16px;
+      max-width: 480px;
+      width: 100%;
+      padding: 28px;
+      position: relative;
+      box-shadow: 0 24px 48px rgba(0,0,0,0.3);
+    }
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: #f1f5f9;
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .selected-tag {
+      background: #fff0e6;
+      color: #c2410c;
+      padding: 9px 12px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      display: none;
+    }
+
+    @media (min-width: 721px) {
+      .dimension-tunnel { padding-block: clamp(140px, 24vh, 225px); }
+      .tunnel-intro { margin-bottom: clamp(100px, 18vh, 185px); }
+      .dim-card { min-height: clamp(290px, 41vh, 420px); display: grid; align-content: center; }
+      .neon-epiphany-zone { padding: clamp(44px, 8vh, 90px) 44px; }
+      .neon-step-card { padding: clamp(28px, 4vw, 54px); min-height: clamp(235px, 34vh, 355px); }
+      .neon-cta-bar { padding: 40px 28px; }
+      .faq-sec { padding: clamp(130px, 23vh, 245px) 0; }
+      .faq-list { gap: 20px; }
+      details.faq-item { padding: clamp(65px, 11vh, 115px) 32px; }
+    }
+    @media (max-width: 1120px) {
+      .header-phone { display: none; }
+    }
+    @media (max-width: 900px) {
+      nav.main-nav { display: none; }
+      .header-phone { display: block; }
+      .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .container { padding-inline: 16px; }
+      .topbar .container { flex-wrap: wrap; gap: 4px 12px; }
+      .nav-wrap { height: 66px; gap: 8px; }
+      .hero-grid, .cat-grid, .dim-grid, .neon-steps-grid, .footer-grid { grid-template-columns: minmax(0, 1fr); }
+      .hero h1 { font-size: 29px; }
+      .hero-stats { gap: 10px; }
+      .stat-item strong { white-space: normal; }
+      .neon-epiphany-zone { padding: 28px 20px; }
+      .prod-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .prod-grid.wide, .prod-grid.reverse { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .feature .prod-card { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
+      .photo-track img { height: clamp(125px, 34vw, 210px); padding: 0; }
+      .feature img { height: clamp(210px, 56vw, 310px); }
+      .prod-body { padding: 12px 10px; }
+      .prod-body h4 { font-size: 15px; }
+      .prod-body .btn, .neon-cta-bar .btn { white-space: normal; text-align: center; }
+      .photo-prev { left: 4px; }
+      .photo-next { right: 4px; }
+      .photo-arrow { width: 40px; height: 40px; }
+      .photo-count { bottom: 4px; right: 4px; }
+    }
+    @media (max-width: 480px) {
+      .header-phone { display: none; }
+      .logo { font-size: 18px; gap: 8px; }
+      .logo-badge { width: 32px; height: 32px; }
+      .logo span small { font-size: 9px; }
+      header .btn { padding-inline: 9px; }
+      .neon-cta-bar { padding-inline: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <span>Санкт-Петербург • Отгрузка ТК по всей России и СНГ • Более 20 лет на рынке</span>
+      <div>
+        <a href="mailto:ooo_ladoga@list.ru">ooo_ladoga@list.ru</a> &nbsp;|&nbsp;
+        <a href="tel:+79500398778">+7 (950) 039-87-78</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="logo">
+        <div class="logo-badge">Л</div>
+        <span>ЛадогА <small>Трикотажное производство</small></span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="#categories">Категории</a>
+        <a href="#catalog">Каталог манжет</a>
+        <a href="#production">О производстве</a>
+        <a href="#steps">Как заказать</a>
+        <a href="#faq">Вопросы и опт</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+79500398778" class="header-phone">+7 (950) 039-87-78</a>
+        <button class="btn btn-primary btn-sm" onclick="openOrderModal('Запрос оптового прайса и палитры цветов')">Запросить прайс</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">Оптовое производство • Склад и под заказ</span>
+        <h1>Трикотажные манжеты, подвязы и полотно оптом от производителя</h1>
+        <p class="lead">
+          Выпускаем готовые манжеты, воротники, подвязы, трикотажную «трубу» и полотно для швейных производств. Крупный и мелкий опт со склада в Санкт-Петербурге с отправкой по всей России.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#catalog" class="btn btn-primary">Смотреть каталог манжет</a>
+          <button class="btn btn-outline-dark" onclick="openOrderModal('Расчёт оптовой партии / индивидуальный заказ')">Запросить оптовую цену</button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>20+ лет</strong>
+            <span>опыт работы в трикотаже</span>
+          </div>
+          <div class="stat-item">
+            <strong>От 50 пар</strong>
+            <span>мелкий и крупный опт</span>
+          </div>
+          <div class="stat-item">
+            <strong>30+ цветов</strong>
+            <span>в наличии на складе</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Быстрый расчёт оптового заказа</h3>
+        <p>Пришлём актуальный прайс-лист, карту цветов и рассчитаем стоимость партии за 15 минут.</p>
+        <form onsubmit="submitForm(event, 'Запрос прайса с первого экрана')">
+          <div class="form-group">
+            <label>Какая продукция интересует?</label>
+            <select class="form-control">
+              <option>Трикотажные манжеты (гладкие / в рубчик / с полосками)</option>
+              <option>Подвязы поясные и воротники</option>
+              <option>Трикотажная «труба» (рукава в рулонах)</option>
+              <option>Трикотажное полотно (кашкорсе / рибана)</option>
+              <option>Комплекты (манжеты + подвяз + ворот)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Телефон или мессенджер *</label>
+            <input type="tel" class="form-control" placeholder="+7 (___) ___-__-__" required />
+          </div>
+          <div class="form-group">
+            <label>Цвет, размер и примерный тираж</label>
+            <input type="text" class="form-control" placeholder="Например: чёрный, 7×14 см, 300 пар" />
+          </div>
+          <label class="checkbox-row">
+            <input type="checkbox" required checked />
+            <span>Согласен с <a href="https://xn----7sbabmflh2bpmg4d4g.xn--p1ai/privacy" target="_blank" rel="noopener">Политикой конфиденциальности</a> и обработкой персональных данных</span>
+          </label>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Подготовить запрос по почте</button>
+          <p>Откроется почтовое приложение. Отправьте письмо вручную.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <h2>Направления производства</h2>
+          <p>6 базовых категорий трикотажных комплектующих для фабрик, швейных цехов, производителей спецодежды и брендов.</p>
+        </div>
+      </div>
+
+      <div class="cat-grid">
+        <a href="#catalog" class="cat-card" onclick="filterCatalog('mangety')">
+          <div>
+            <h3>Трикотажные манжеты</h3>
+            <p>Готовые манжеты для куртки, пуховика, свитшота и спецодежды. Различные классы вязки и плотности.</p>
+          </div>
+          <span class="cat-meta">Мин. партия: от 50 пар →</span>
+        </a>
+
+        <a href="#catalog" class="cat-card" onclick="filterCatalog('podvyazy')">
+          <div>
+            <h3>Подвязы и воротники</h3>
+            <p>Эластичные подвязы по низу изделия и воротники стойка/поло для верхней и спортивной одежды.</p>
+          </div>
+          <span class="cat-meta">Мин. партия: от 50 шт. →</span>
+        </a>
+
+        <a href="#catalog" class="cat-card" onclick="filterCatalog('truba')">
+          <div>
+            <h3>Трикотажная «труба»</h3>
+            <p>Бесшовный кругловязаный рукав для самостоятельной нарезки манжет и поясов нужной длины.</p>
+          </div>
+          <span class="cat-meta">Мин. партия: от 1 бобины (5 кг) →</span>
+        </a>
+
+        <a href="#catalog" class="cat-card" onclick="filterCatalog('polotno')">
+          <div>
+            <h3>Трикотажное полотно</h3>
+            <p>Рибана, кашкорсе и ластик высокой эластичности. Широкая палитра оттенков в наличии на складе.</p>
+          </div>
+          <span class="cat-meta">Мин. партия: от 1 рулона →</span>
+        </a>
+
+        <a href="#catalog" class="cat-card" onclick="filterCatalog('komplekty')">
+          <div>
+            <h3>Комплекты (манжеты + подвяз)</h3>
+            <p>Подобранные в единый тон комплекты фурнитуры для пошива бомберов, худи и утеплённых костюмов.</p>
+          </div>
+          <span class="cat-meta">Мин. партия: от 30 комплектов →</span>
+        </a>
+
+        <a href="#catalog" class="cat-card" onclick="openOrderModal('Индивидуальная вязка по образцу')">
+          <div>
+            <h3>Индивидуальный заказ</h3>
+            <p>Вязка по вашему образцу, размеру, составу (акрил, полушерсть, хлопок, полиэстер) и пантону.</p>
+          </div>
+          <span class="cat-meta">Расчёт по ТЗ →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog" class="catalog-sec">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <h2>Каталог манжет и трикотажа</h2>
+          <p>В каждой карточке несколько фотографий одной позиции из каталога «ЛадогА». Листайте стрелками или свайпом. Оттенки на экране могут отличаться от фактических.</p>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" type="button" data-filter="all" aria-pressed="true">Все позиции</button>
+        <button class="tab-btn" type="button" data-filter="mangety" aria-pressed="false">Манжеты</button>
+        <button class="tab-btn" type="button" data-filter="podvyazy" aria-pressed="false">Подвязы</button>
+        <button class="tab-btn" type="button" data-filter="truba" aria-pressed="false">Рукава и труба</button>
+        <button class="tab-btn" type="button" data-filter="polotno" aria-pressed="false">Полотно</button>
+        <button class="tab-btn" type="button" data-filter="komplekty" aria-pressed="false">Комплекты</button>
+      </div>
+
+      <div id="catalogRows"></div>
+      <noscript>Для просмотра каруселей нужен JavaScript. Фотографии также доступны в <a href="https://xn----7sbabmflh2bpmg4d4g.xn--p1ai/#catalog">официальном каталоге</a>.</noscript>
+
+      <template id="productCard">
+        <article class="prod-card">
+          <div class="prod-visual" role="group" aria-roledescription="карусель">
+            <div class="photo-track" tabindex="0" role="group" aria-label="Фотографии изделия"></div>
+            <button class="photo-arrow photo-prev" type="button" aria-label="Предыдущая фотография">‹</button>
+            <button class="photo-arrow photo-next" type="button" aria-label="Следующая фотография">›</button>
+            <span class="photo-count" aria-live="polite"></span>
+          </div>
+          <div class="prod-body">
+            <span class="prod-category"></span>
+            <h4></h4>
+            <button class="btn btn-primary btn-sm" type="button">Запросить оптовую цену</button>
+          </div>
+        </article>
+      </template>
+    </div>
+  </section>
+
+  <!-- The light half begins here. -->
+  <section id="production" class="dimension-tunnel">
+    <div class="container">
+      <div class="tunnel-intro">
+        <span>Производственная база • Санкт-Петербург</span>
+        <h2>Почему швейные фабрики доверяют нам комплектующие</h2>
+        <p>Когда манжета теряет форму после первой стирки или оттенок подвяза не попадает в тон куртки — встаёт вся партия. Мы решаем это на уровне сырья и оборудования.</p>
+      </div>
+
+      <div class="dim-grid">
+        <div class="dim-card">
+          <h3>20+ лет в трикотаже</h3>
+          <p>Отлаженное производство в Санкт-Петербурге с контролем каждого этапа вязки и термообработки.</p>
+        </div>
+        <div class="dim-card">
+          <h3>Честный состав пряжи</h3>
+          <p>Никакой путаницы между акрилом, полиэстером и полушерстью — характеристики строго соответствуют паспорту партии.</p>
+        </div>
+        <div class="dim-card">
+          <h3>Единый тон в комплекте</h3>
+          <p>Вяжем манжеты, поясной подвяз и воротник из одной партии крашения пряжи — стопроцентное попадание в оттенок.</p>
+        </div>
+        <div class="dim-card">
+          <h3>Гибкость по объёму</h3>
+          <p>Отгружаем от 1 упаковки (50 пар) со склада для ателье и запускаем крупные серии под график фабрики.</p>
+        </div>
+      </div>
+
+      <!-- EPIPHANY ZONE: DAZZLING WHITE + NEON DIMENSION (SAME CLEAN 4-COLUMN STRUCTURE) -->
+      <div id="steps" class="neon-epiphany-zone">
+        <div class="neon-header">
+          <div>
+            <span class="neon-pill">⚡ Новый уровень скорости поставок</span>
+            <h2>Как проходит оптовый заказ от заявки до отгрузки</h2>
+          </div>
+          <p>Прозрачный маршрут без лишних звонков: от выбора манжеты в каталоге до получения трек-номера транспортной компании.</p>
+        </div>
+
+        <div class="neon-steps-grid">
+          <div class="neon-step-card">
+            <span class="neon-step-num">Шаг 01 • Запрос</span>
+            <h4>Выбор позиции и объёма</h4>
+            <p>Нажмите «Запросить оптовую цену» в карточке манжет или отправьте фото образца для подбора аналога.</p>
+          </div>
+
+          <div class="neon-step-card">
+            <span class="neon-step-num">Шаг 02 • Палитра</span>
+            <h4>Подбор оттенка и резерв</h4>
+            <p>Менеджер проверяет остатки на складе СПб, присылает фото цветов при дневном свете и фиксирует цену.</p>
+          </div>
+
+          <div class="neon-step-card">
+            <span class="neon-step-num">Шаг 03 • Документы</span>
+            <h4>Официальный счёт и УПД</h4>
+            <p>Выставляем счёт от ООО «ЛадогА» для юрлиц и ИП с полным пакетом закрывающих документов.</p>
+          </div>
+
+          <div class="neon-step-card">
+            <span class="neon-step-num">Шаг 04 • Логистика</span>
+            <h4>Упаковка и отправка ТК</h4>
+            <p>Комплектуем партию, передаём в СДЭК, Деловые Линии или ПЭК и отправляем вам трек-номер.</p>
+          </div>
+        </div>
+
+        <div class="neon-cta-bar">
+          <div>
+            <h3>Нужна живая карта цветов или расчёт нестандартной вязки?</h3>
+            <p>Отправим актуальный прайс-лист со складскими остатками и подберём цвет под вашу ткань.</p>
+          </div>
+          <button class="btn btn-neon" onclick="openOrderModal('Запрос карты цветов и расчёт партии (из блока этапов)')">Запросить карту цветов и прайс</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRIGHT FAQ SECTION -->
+  <section id="faq" class="faq-sec">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <h2>Частые вопросы оптовых покупателей</h2>
+          <p>Ответы по минимальным партиям, подбору оттенков, размерам и доставке по России.</p>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Какая минимальная сумма или объём оптового заказа?</summary>
+          <p>Минимальная партия зависит от категории со склада: для манжет и подвязов — от 1 упаковки (50 пар / 50 шт.), для комплектов — от 30 комплектов, для трикотажной «трубы» — от 1 бобины (5 кг), для полотна — от 1 рулона (~20 кг). При индивидуальной вязке под заказ минимальный тираж рассчитывается от 100–300 единиц.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Можно ли заказать нужный цвет по нашему образцу или пантону?</summary>
+          <p>Да, мы подбираем ближайший оттенок из складской палитры пряжи либо заказываем крашение под ваш образец. Пришлите фото-референс или отправьте образец ткани — менеджер предложит варианты с фото при дневном освещении.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Какие размеры и классы вязки доступны?</summary>
+          <p>Стандартные размеры указаны в каждой карточке товара. Если вам нужна нестандартная высота манжета, ширина рукава или особый раппорт вязки (1×1, 2×2, ластиком, с полосками) — свяжитесь с нами для расчёта индивидуального выпуска.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Как осуществляется доставка и какие документы предоставляете?</summary>
+          <p>Отправляем заказы транспортными компаниями (СДЭК, Деловые Линии, ПЭК и др.) по всей России и СНГ, также доступен самовывоз со склада в Санкт-Петербурге. Работаем по безналичному расчёту с предоставлением УПД / накладной.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- DARK FOOTER -->
+  <footer id="contacts">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>ООО «ЛадогА» — Трикотажное производство</h4>
+          <p style="margin-bottom: 12px;">Оптовое производство и продажа трикотажных манжет, подвязов, воротников, рукавов и полотна со склада в Санкт-Петербурге и под заказ.</p>
+          <p style="font-size: 13px; color: #64748b;">
+            ИНН 7811083522 • КПП 783901001 • ОГРН 1037825000421<br />
+            190020, г. Санкт-Петербург, наб. Обводного канала, д. 134-136-138, корп. 36, лит. А, пом. 36/5/4
+          </p>
+        </div>
+
+        <div>
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="#categories">Категории продукции</a></li>
+            <li><a href="#catalog">Каталог манжет и цены</a></li>
+            <li><a href="#production">О производстве</a></li>
+            <li><a href="#steps">Этапы заказа</a></li>
+            <li><a href="#faq">Частые вопросы</a></li>
+            <li><a href="https://xn----7sbabmflh2bpmg4d4g.xn--p1ai/privacy" target="_blank" rel="noopener">Политика конфиденциальности</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Отдел оптовых продаж</h4>
+          <ul>
+            <li>Телефон: <a href="tel:+79500398778"><strong>+7 (950) 039-87-78</strong></a></li>
+            <li>E-mail: <a href="mailto:ooo_ladoga@list.ru"><strong>ooo_ladoga@list.ru</strong></a></li>
+            <li>Режим работы: Пн–Пт с 09:00 до 18:00 (МСК)</li>
+            <li style="margin-top: 8px;">
+              <button class="btn btn-primary btn-sm" onclick="openOrderModal('Заявка из подвала сайта')">Оставить заявку на расчёт</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© ООО «ЛадогА». Все права защищены. Цены на сайте носят информационный характер.</span>
+        <a href="https://xn----7sbabmflh2bpmg4d4g.xn--p1ai/privacy" target="_blank" rel="noopener">Политика обработки персональных данных</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ORDER MODAL -->
+  <div class="modal-backdrop" id="orderModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeOrderModal()" aria-label="Закрыть">×</button>
+      <h3 style="font-size: 21px; margin-bottom: 6px;">Запрос оптовой цены</h3>
+      <p style="font-size: 13.5px; color: var(--text-muted); margin-bottom: 14px;">Уточним наличие на складе, доступные цвета и рассчитаем точную цену под ваш объём.</p>
+
+      <div class="selected-tag" id="selectedProductTag"></div>
+
+      <form onsubmit="submitForm(event, document.getElementById('hiddenProductInput').value)">
+        <input type="hidden" id="hiddenProductInput" name="product" value="" />
+        <div class="form-group">
+          <label>Ваше имя или название компании</label>
+          <input type="text" class="form-control" placeholder="Иван / Швейный цех" />
+        </div>
+        <div class="form-group">
+          <label>Телефон для связи (WhatsApp / Telegram) *</label>
+          <input type="tel" class="form-control" placeholder="+7 (___) ___-__-__" required />
+        </div>
+        <div class="form-group">
+          <label>Нужный цвет и количество</label>
+          <input type="text" class="form-control" placeholder="Например: тёмно-синий, 200 пар" />
+        </div>
+        <label class="checkbox-row">
+          <input type="checkbox" required checked />
+          <span>Я соглашаюсь с <a href="https://xn----7sbabmflh2bpmg4d4g.xn--p1ai/privacy" target="_blank" rel="noopener">Политикой конфиденциальности</a> и обработкой персональных данных</span>
+        </label>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Подготовить письмо</button>
+        <p>Откроется почтовое приложение. Отправьте письмо вручную.</p>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function openOrderModal(productName) {
+      const modal = document.getElementById('orderModal');
+      const tag = document.getElementById('selectedProductTag');
+      const hidden = document.getElementById('hiddenProductInput');
+      hidden.value = productName || 'Общий запрос прайса';
+      if (productName) {
+        tag.textContent = 'Выбрано: ' + productName;
+        tag.style.display = 'block';
+      } else {
+        tag.style.display = 'none';
+      }
+      modal.classList.add('open');
+    }
+
+    function closeOrderModal() {
+      document.getElementById('orderModal').classList.remove('open');
+    }
+
+    document.getElementById('orderModal').addEventListener('click', function(e) {
+      if (e.target === this) closeOrderModal();
+    });
+
+    const catalogRows = document.getElementById('catalogRows');
+    const productCard = document.getElementById('productCard');
+    const catalogTabs = document.querySelectorAll('.tab-btn');
+    const catalogGroups = [
+      ['Манжеты 1×1', 'wide', 'mangety', [
+        ['281317840512', 'Акриловые манжеты средней плотности, 8 × 9,5 см'],
+        ['187627298282', 'Тонкие манжеты 1×1, 14 класс']
+      ]],
+      ['Тонкие и плотные манжеты', '', 'mangety', [
+        ['175577970732', 'Тонкие манжеты 2×2'],
+        ['192953290352', 'Плотные манжеты со швом'],
+        ['900017935832', 'Плотные манжеты без шва']
+      ]],
+      ['Детские манжеты и подвязы с полосками', 'reverse', 'mangety', [
+        ['511437075202', 'Детские манжеты', 2],
+        ['881088946372', 'Подвяз средней плотности с полосками', 3, 'podvyazy']
+      ]],
+      ['Подвязы', 'feature', 'podvyazy', [
+        ['510593181722', 'Плотные поясные подвязы']
+      ]],
+      ['Трикотажные рукава', '', 'truba', [
+        ['926101525712', 'Плотные рукава 2×2'],
+        ['304022635692', 'Тонкие рукава 2×2'],
+        ['587093018652', 'Тонкие рукава 1×1']
+      ]],
+      ['Трикотажная труба и акриловое полотно', 'wide', 'truba', [
+        ['606306735292', 'Тонкая полушерстяная труба 2×2, 40 см'],
+        ['513725082932', 'Тонкое акриловое полотно', 2, 'polotno']
+      ]],
+      ['Полушерстяное полотно', 'feature', 'polotno', [
+        ['205954590332', 'Тонкое полушерстяное полотно']
+      ]],
+      ['Трикотажные комплекты', '', 'komplekty', [
+        ['417666862922', 'Тонкие комплекты'],
+        ['887404475082', 'Плотные комплекты'],
+        ['205352887032', 'Акриловые комплекты']
+      ]]
+    ];
+    catalogTabs[0].textContent += ` (${catalogGroups.reduce((total, group) => total + group[3].length, 0)})`;
+
+    catalogGroups.forEach(([heading, layout, category, products], rowIndex) => {
+      const row = document.createElement('div');
+      row.className = 'catalog-row';
+      const title = document.createElement('h3');
+      const number = document.createElement('span');
+      number.textContent = String(rowIndex + 1).padStart(2, '0');
+      title.append(number, heading);
+      const grid = document.createElement('div');
+      grid.className = `prod-grid ${layout}`;
+
+      products.forEach(([id, name, count = 3, cat = category]) => {
+        const card = productCard.content.firstElementChild.cloneNode(true);
+        card.dataset.cat = cat;
+        card.querySelector('h4').textContent = name;
+        card.querySelector('.prod-category').textContent = [...catalogTabs].find(tab => tab.dataset.filter === cat).textContent;
+        card.querySelector('.prod-body button').addEventListener('click', () => openOrderModal(name));
+        card.querySelector('.prod-visual').setAttribute('aria-label', name);
+        const track = card.querySelector('.photo-track');
+        const counter = card.querySelector('.photo-count');
+        counter.textContent = `1 / ${count}`;
+
+        for (let i = 1; i <= count; i++) {
+          const image = document.createElement('img');
+          image.alt = `${name}, фото ${i} из ${count}`;
+          image.loading = 'lazy';
+          image.src = `ladoga-catalog-photos/${id}-${i}.jpg`;
+          track.append(image);
+        }
+
+        const current = () => Math.round(track.scrollLeft / track.clientWidth);
+        const show = step => {
+          const index = (current() + step + count) % count;
+          track.scrollTo({ left: index * track.clientWidth, behavior: 'instant' });
+        };
+        card.querySelector('.photo-prev').addEventListener('click', () => show(-1));
+        card.querySelector('.photo-next').addEventListener('click', () => show(1));
+        track.addEventListener('keydown', event => {
+          if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+          event.preventDefault();
+          show(event.key === 'ArrowLeft' ? -1 : 1);
+        });
+        track.addEventListener('scroll', () => {
+          if (!track.clientWidth) return;
+          const label = `${current() + 1} / ${count}`;
+          if (counter.textContent !== label) counter.textContent = label;
+        }, { passive: true });
+        grid.append(card);
+      });
+
+      row.append(title, grid);
+      catalogRows.append(row);
+    });
+
+    function filterCatalog(cat) {
+      catalogTabs.forEach(tab => {
+        const active = tab.dataset.filter === cat;
+        tab.classList.toggle('active', active);
+        tab.setAttribute('aria-pressed', String(active));
+      });
+      catalogRows.querySelectorAll('.catalog-row').forEach(row => {
+        const cards = [...row.querySelectorAll('.prod-card')];
+        cards.forEach(card => { card.hidden = cat !== 'all' && card.dataset.cat !== cat; });
+        row.hidden = cards.every(card => card.hidden);
+      });
+    }
+    catalogTabs.forEach(tab => tab.addEventListener('click', () => filterCatalog(tab.dataset.filter)));
+
+    function submitForm(e, context) {
+      e.preventDefault();
+      const fields = [...e.currentTarget.querySelectorAll('.form-group .form-control')];
+      const details = fields.filter(field => field.value.trim()).map(field =>
+        `${field.closest('.form-group').querySelector('label').textContent.trim()}: ${field.value.trim()}`
+      );
+      const subject = encodeURIComponent(context || 'Запрос оптовой цены');
+      location.href = `mailto:ooo_ladoga@list.ru?subject=${subject}&body=${encodeURIComponent(details.join('\r\n'))}`;
+    }
+  </script>
+</body>
+</html>
